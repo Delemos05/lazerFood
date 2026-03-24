@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#005a10",
+              "on-primary": "#006413",
+              "inverse-primary": "#006f16",
+              "outline-variant": "#494847",
+              "primary-dim": "#00ec3b",
+              "background": "#0e0e0e",
+              "on-secondary-container": "#fff5ff",
+              "surface": "#0e0e0e",
+              "on-error": "#450900",
+              "on-tertiary-fixed-variant": "#005762",
+              "inverse-on-surface": "#565554",
+              "surface-container-high": "#201f1f",
+              "outline": "#777575",
+              "on-error-container": "#ffd2c8",
+              "tertiary-fixed-dim": "#00d4ec",
+              "on-secondary-fixed-variant": "#7900c6",
+              "surface-container": "#1a1919",
+              "tertiary-dim": "#00d4ec",
+              "primary-fixed-dim": "#00ec3b",
+              "on-primary-fixed-variant": "#006513",
+              "on-background": "#ffffff",
+              "surface-tint": "#9cff93",
+              "primary-container": "#00fc40",
+              "tertiary-fixed": "#00e3fd",
+              "secondary-dim": "#a533ff",
+              "tertiary": "#81ecff",
+              "primary": "#9cff93",
+              "surface-container-highest": "#262626",
+              "on-tertiary": "#005762",
+              "surface-container-low": "#131313",
+              "on-surface": "#ffffff",
+              "primary-fixed": "#00fc40",
+              "on-surface-variant": "#adaaaa",
+              "error-dim": "#d53d18",
+              "on-primary-fixed": "#00440a",
+              "inverse-surface": "#fcf8f8",
+              "surface-dim": "#0e0e0e",
+              "secondary-container": "#8c00e5",
+              "on-secondary": "#340059",
+              "error": "#ff7351",
+              "secondary": "#c47fff",
+              "error-container": "#b92902",
+              "on-secondary-fixed": "#500086",
+              "surface-bright": "#2c2c2c",
+              "secondary-fixed-dim": "#ddb3ff",
+              "surface-variant": "#262626",
+              "secondary-fixed": "#e7c5ff",
+              "on-tertiary-fixed": "#003840",
+              "on-tertiary-container": "#004d57",
+              "surface-container-lowest": "#000000",
+              "tertiary-container": "#00e3fd"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .glassmorphism {
+        background: rgba(255, 255, 255, 0.05);
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .tonal-stacking {
+        background: linear-gradient(180deg, rgba(255,255,255,0.05) 0%, rgba(255,255,255,0) 100%);
+      }
+      .no-line { border: none; }
+      .tonal-shift { background: linear-gradient(to bottom, #0e0e0e, transparent); }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl flex justify-between items-center px-6 h-20 w-full shadow-[0px_4px_30px_rgba(0,255,65,0.05)]">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 duration-200 text-[#00FF41] hover:opacity-80 transition-opacity">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Space_Grotesk'] font-bold tracking-tight text-2xl font-black tracking-tighter text-[#00FF41] uppercase">LAZERFOOD</h1>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-10 h-10 rounded-full overflow-hidden border border-primary/20">
+<img alt="User Profile" data-alt="portrait of a professional young man with a friendly expression in a modern studio setting with soft lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGO-vCxp2enK4BydygfN1xKjzEsItDSvUB4cd9SC5kI7PS5_vr-glw5SZWwoOM5mJYsNfrQ4IpB9qmn-LDCCOAl56HErznWh9d-p0XiPdLW4TQmvtGzmscSeQ4d6FNIa3lmds9_9WrzZnGMNgdjSpIfnAhPmi8b2L86cdVnyYYhZDoiJyoyfW7wfuiJd75OmzSVGml6W73qUn_BTNyBmjYJB59oiK9o3PMZRR3qeko2JPcD0KduaO9YxB-x4qGABLYQjCLttI86w"/>
+</div>
+</div>
+</header>
+<main class="pt-20 pb-32">
+<!-- Hero Section -->
+<section class="relative w-full h-[442px] overflow-hidden">
+<img alt="Restaurant Interior" class="w-full h-full object-cover" data-alt="ultra-modern luxury restaurant interior with neon cyan lighting accents, dark marble surfaces, and floor to ceiling windows at night" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkHLmeYYOs1pe4QH9TAgREQ5w9hYkr4W7vmZFvb8c9J8Z7ih22VndVPQcpKCtLEDc7eMv7_DiXhMw3emkjJWoJWBJdNMwhAJ6dC7ZEAjRFMmqPPbRcxarKNIgyQugJS9PZBNAOCKWqWsM06cZJ9GFkOraoQk-dx6HV1nKIEixwQXWeXQj58gY1PDy74Uz28y6rlZG86pASwoT_-D7ydYYnYj7PQnDk071-YT3XiiltpK3DPyObsq4LQsNjGm9HBd9iyvmjZqYkHA"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-black/40"></div>
+<!-- Quick Actions Overlay -->
+<div class="absolute top-6 left-6 right-6 flex justify-between items-start">
+<button class="w-12 h-12 rounded-full glassmorphism flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<div class="flex gap-3">
+<button class="w-12 h-12 rounded-full glassmorphism flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+<button class="w-12 h-12 rounded-full glassmorphism flex items-center justify-center text-white active:scale-90 transition-transform">
+<span class="material-symbols-outlined">share</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Bento Content Area -->
+<div class="px-6 -mt-20 relative z-10 grid grid-cols-4 md:grid-cols-6 gap-4">
+<!-- Tile 1 (Large Name & Status) -->
+<div class="col-span-4 md:col-span-4 bg-surface-container-low p-8 rounded-xl shadow-2xl relative overflow-hidden group">
+<div class="absolute top-0 right-0 p-6">
+<span class="px-3 py-1 bg-primary/10 text-primary border border-primary/20 rounded-full text-xs font-bold uppercase tracking-widest">Open Now</span>
+</div>
+<h2 class="font-headline text-5xl md:text-6xl font-black text-on-surface mb-6 tracking-tighter leading-[0.9]">NEON KATANA</h2>
+<div class="flex flex-wrap gap-2">
+<span class="px-4 py-2 bg-secondary-container/20 text-secondary border border-secondary/20 rounded-full text-xs font-bold uppercase tracking-widest">Japanese Fusion</span>
+<span class="px-4 py-2 bg-tertiary-container/10 text-tertiary border border-tertiary/20 rounded-full text-xs font-bold uppercase tracking-widest">Cyberpunk Vibe</span>
+<span class="px-4 py-2 bg-white/5 text-on-surface-variant border border-white/10 rounded-full text-xs font-bold uppercase tracking-widest">Live DJ</span>
+</div>
+</div>
+<!-- Tile 2 (Medium Price & Distance) -->
+<div class="col-span-2 md:col-span-2 bg-surface-container-highest p-6 rounded-xl flex flex-col justify-between border border-white/5">
+<div class="flex justify-between items-start">
+<span class="material-symbols-outlined text-primary-dim text-3xl">payments</span>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1">Price</p>
+<p class="font-headline text-2xl font-bold text-primary">$$$</p>
+</div>
+</div>
+<div class="flex justify-between items-end">
+<span class="material-symbols-outlined text-secondary-dim text-3xl">near_me</span>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant mb-1">Distance</p>
+<p class="font-headline text-2xl font-bold text-on-surface">1.2km</p>
+</div>
+</div>
+</div>
+<!-- Tile 3 (Featured Dish) -->
+<div class="col-span-4 md:col-span-3 h-[300px] relative rounded-xl overflow-hidden group">
+<img alt="Signature Dish" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="extreme close up of artistic sushi rolls with vibrant roe and microgreens on a black slate platter with dramatic side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSqMYlATUBUYimvXUmfSbgoxrqxGcZ1gkQSGgEBjZNGTufkH7m4An93tnw5R6DTGopHu02yjOuHqVwjfdx3tnVSlMJhJcxz7rF6R675ZquVGZgH_e9gt-mCgxYv4UXC0MGpiO59FgekczEP6ebMDp6fVch2hk3MYpVLDsaiKFNkq8iEYqJ9CQGBWgWpiqv6qQBI5sEfaHD8czz23b9YNtd0jVCttPZFo3ulFR_CnvxY_SE2xNNyePHLu0R-pD24-Fa-qXrNsdQww"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent"></div>
+<div class="absolute bottom-6 left-6">
+<p class="text-[10px] font-bold uppercase tracking-widest text-primary mb-1">Featured Dish</p>
+<h3 class="font-headline text-2xl font-bold text-white leading-none">Electric Eel Roll</h3>
+</div>
+</div>
+<!-- Tile 4 (Reviews) -->
+<div class="col-span-4 md:col-span-3 bg-surface-container-high p-8 rounded-xl flex flex-col justify-center items-center text-center border border-white/5">
+<div class="relative mb-4">
+<div class="absolute inset-0 blur-2xl bg-primary/20 rounded-full"></div>
+<p class="font-headline text-7xl font-black text-on-surface relative">4.8</p>
+</div>
+<div class="flex gap-1 mb-2">
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-primary-container">star_half</span>
+</div>
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Based on 200+ Reviews</p>
+</div>
+<!-- Tile 5 (Wide Info) -->
+<div class="col-span-4 md:col-span-6 bg-surface-container p-8 rounded-xl grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+<div>
+<h4 class="font-headline text-lg font-bold mb-4 flex items-center gap-2 uppercase tracking-tight">
+<span class="material-symbols-outlined text-primary">schedule</span>
+                        Opening Hours
+                    </h4>
+<ul class="space-y-2 text-sm text-on-surface-variant">
+<li class="flex justify-between"><span>Mon - Thu</span> <span class="text-on-surface">18:00 - 01:00</span></li>
+<li class="flex justify-between"><span>Fri - Sat</span> <span class="text-on-surface">18:00 - 04:00</span></li>
+<li class="flex justify-between text-primary font-bold"><span>Sunday</span> <span>Closed</span></li>
+</ul>
+</div>
+<div class="flex flex-col gap-3">
+<button class="w-full py-4 rounded-full border border-white/10 flex items-center justify-center gap-3 hover:bg-white/5 transition-colors font-bold uppercase tracking-widest text-xs">
+<span class="material-symbols-outlined text-primary">call</span>
+                        Contact Venue
+                    </button>
+<button class="w-full py-4 rounded-full border border-white/10 flex items-center justify-center gap-3 hover:bg-white/5 transition-colors font-bold uppercase tracking-widest text-xs">
+<span class="material-symbols-outlined text-secondary">map</span>
+                        View on Map
+                    </button>
+</div>
+</div>
+</div>
+</main>
+<!-- Bottom Action Bar (Fixed) -->
+<div class="fixed bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-background to-transparent pointer-events-none z-50">
+<div class="max-w-4xl mx-auto pointer-events-auto">
+<button class="w-full bg-primary-container py-6 rounded-full shadow-[0_10px_40px_rgba(0,252,64,0.3)] flex items-center justify-center gap-4 active:scale-95 duration-300 transition-all group overflow-hidden relative">
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover:translate-y-0 transition-transform duration-500"></div>
+<span class="material-symbols-outlined font-black text-on-primary-container relative z-10">restaurant_menu</span>
+<span class="font-headline text-xl font-black text-on-primary-container uppercase tracking-tighter relative z-10">Book a Table</span>
+</button>
+</div>
+</div>
+<!-- Hidden Navigation Shell (Suppressed as per task focusing on Detail Screen) -->
+<!-- The BottomNavBar from JSON is omitted here as per 'Suppression' rule for focused journey screens -->
+</body></html>

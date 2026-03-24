@@ -1,0 +1,131 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&family=Manrope:wght@200;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+/* FORÇAR TEMA - SOBRESCREVER TAILWIND */
+@layer utilities {
+  .theme-force-dark {
+    background-color: #0e0e0e !important;
+    color: #ffffff !important;
+  }
+  
+  .theme-force-light {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  .surface-force-dark {
+    background-color: #131313 !important;
+  }
+  
+  .surface-force-light {
+    background-color: #f8f9fa !important;
+  }
+  
+  .surface-high-force-dark {
+    background-color: #1a1919 !important;
+  }
+  
+  .surface-high-force-light {
+    background-color: #ffffff !important;
+  }
+}
+
+@layer base {
+  :root {
+    --font-headline: "Space Grotesk", sans-serif;
+    --font-body: "Manrope", sans-serif;
+    
+    /* Dark mode (default) */
+    --color-background: #0e0e0e;
+    --color-primary-neon: #00FF41;
+    --color-surface-low: #131313;
+    --color-surface-high: #1a1919;
+    --color-surface-highest: #262626;
+    --color-surface-container-low: #1a1919;
+    --color-surface-container-high: #262626;
+    --color-on-surface: #ffffff;
+    --color-on-surface-variant: #9ca3af;
+    --color-on-primary-container: #000000;
+  }
+
+  .light {
+    /* Light mode colors - FORÇADO */
+    --color-background: #ffffff !important;
+    --color-surface-low: #f8f9fa !important;
+    --color-surface-high: #ffffff !important;
+    --color-surface-highest: #ffffff !important;
+    --color-surface-container-low: #f1f3f4 !important;
+    --color-surface-container-high: #ffffff !important;
+    --color-on-surface: #000000 !important;
+    --color-on-surface-variant: #6c757d !important;
+    --color-on-primary-container: #ffffff !important;
+  }
+  
+  /* FORÇAR TEMA DIRETO NO BODY */
+  body {
+    background-color: #0e0e0e !important;
+    color: #ffffff !important;
+    font-family: var(--font-body);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+  
+  .light body {
+    background-color: #ffffff !important;
+    color: #000000 !important;
+  }
+  
+  /* FORÇAR SUPERFÍCIES */
+  .bg-surface-low {
+    background-color: #131313 !important;
+  }
+  
+  .light .bg-surface-low {
+    background-color: #f8f9fa !important;
+  }
+  
+  .bg-surface-high {
+    background-color: #1a1919 !important;
+  }
+  
+  .light .bg-surface-high {
+    background-color: #ffffff !important;
+  }
+  
+  .bg-surface-highest {
+    background-color: #262626 !important;
+  }
+  
+  .light .bg-surface-highest {
+    background-color: #ffffff !important;
+  }
+  
+  .glass-effect {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: background 0.3s ease, border 0.3s ease;
+  }
+  
+  .light .glass-effect {
+    background: rgba(0, 0, 0, 0.05) !important;
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+  }
+  
+  /* FORÇAR TEXTOS */
+  .text-gray-400, .text-gray-500, .text-gray-600 {
+    color: #9ca3af !important;
+  }
+  
+  .light .text-gray-400, .light .text-gray-500, .light .text-gray-600 {
+    color: #6c757d !important;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+

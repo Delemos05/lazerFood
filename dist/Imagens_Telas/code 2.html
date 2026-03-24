@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700;800;900&amp;family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#005a10",
+              "on-primary": "#006413",
+              "inverse-primary": "#006f16",
+              "outline-variant": "#494847",
+              "primary-dim": "#00ec3b",
+              "background": "#0e0e0e",
+              "on-secondary-container": "#fff5ff",
+              "surface": "#0e0e0e",
+              "on-error": "#450900",
+              "on-tertiary-fixed-variant": "#005762",
+              "inverse-on-surface": "#565554",
+              "surface-container-high": "#201f1f",
+              "outline": "#777575",
+              "on-error-container": "#ffd2c8",
+              "tertiary-fixed-dim": "#00d4ec",
+              "on-secondary-fixed-variant": "#7900c6",
+              "surface-container": "#1a1919",
+              "tertiary-dim": "#00d4ec",
+              "primary-fixed-dim": "#00ec3b",
+              "on-primary-fixed-variant": "#006513",
+              "on-background": "#ffffff",
+              "surface-tint": "#9cff93",
+              "primary-container": "#00fc40",
+              "tertiary-fixed": "#00e3fd",
+              "secondary-dim": "#a533ff",
+              "tertiary": "#81ecff",
+              "primary": "#9cff93",
+              "surface-container-highest": "#262626",
+              "on-tertiary": "#005762",
+              "surface-container-low": "#131313",
+              "on-surface": "#ffffff",
+              "primary-fixed": "#00fc40",
+              "on-surface-variant": "#adaaaa",
+              "error-dim": "#d53d18",
+              "on-primary-fixed": "#00440a",
+              "inverse-surface": "#fcf8f8",
+              "surface-dim": "#0e0e0e",
+              "secondary-container": "#8c00e5",
+              "on-secondary": "#340059",
+              "error": "#ff7351",
+              "secondary": "#c47fff",
+              "error-container": "#b92902",
+              "on-secondary-fixed": "#500086",
+              "surface-bright": "#2c2c2c",
+              "secondary-fixed-dim": "#ddb3ff",
+              "surface-variant": "#262626",
+              "secondary-fixed": "#e7c5ff",
+              "on-tertiary-fixed": "#003840",
+              "on-tertiary-container": "#004d57",
+              "surface-container-lowest": "#000000",
+              "tertiary-container": "#00e3fd"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      .glass-effect {
+        backdrop-filter: blur(20px);
+        -webkit-backdrop-filter: blur(20px);
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+      }
+      .neon-glow {
+        box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-primary selection:text-on-primary-fixed">
+<!-- TopAppBar -->
+<nav class="fixed top-0 w-full z-50 bg-[#0e0e0e]/80 backdrop-blur-xl flex justify-between items-center px-6 h-20 w-full shadow-[0px_4px_30px_rgba(0,255,65,0.05)]">
+<div class="flex items-center gap-4">
+<button class="text-[#00FF41] active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-['Space_Grotesk'] font-black tracking-tighter text-[#00FF41] uppercase text-2xl">LAZERFOOD</h1>
+</div>
+<div class="w-10 h-10 rounded-full border-2 border-[#00FF41] overflow-hidden active:scale-95 duration-200 transition-opacity hover:opacity-80">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Close up portrait of a young professional man with a confident smile, neutral background, soft studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC3Yidm3lK52qGstNIjQVlXTwnvRGF7slZDeBzfAOQoglgBKvL_3Menkz7hLv25dW3sKnnlzoGs8nDcU2Zr4WloIpV814vcn6s2j89QKrk3MTzlaJZd8YUD18UtcU41E8EL3z_TFXr36HwxMvCbk0j3r2CB_JROmDmDabil6Gtqg8a9Xqbr4jhwH2DGwJUp-knKegWFbFO3dl3zwlklZbSDTDxlpUrrOHmLZB4-7o0SYPsumLSZuuWfha7b9TWWRX3AehiS10mow"/>
+</div>
+</nav>
+<main class="pt-24 pb-32 px-6 max-w-5xl mx-auto space-y-10">
+<!-- Stories Section -->
+<section>
+<div class="flex gap-4 overflow-x-auto no-scrollbar py-2">
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-20 h-20 rounded-full p-[3px] bg-gradient-to-tr from-primary to-secondary-container">
+<div class="w-full h-full rounded-full border-4 border-background overflow-hidden">
+<img alt="story-1" class="w-full h-full object-cover" data-alt="Elegant cocktail glass on a dark bar counter with neon green lighting reflecting in the glass" src="https://lh3.googleusercontent.com/aida-public/AB6AXuANKLv1FJ4sLH-1Mt0G1er1gXeKL4UVxmI2FkQfH2HC18COP0v76vb2-HDHuQ7QhSV_y8wJBcwUsYt3ylrXJB9nteSFhFGdz0xnM1FQ4VgsRh6Ip7sijysHWUDMocuHhtbIFOV3H9TOyv0HC5HQuXXEjKOLoHIwwcYeoXAaTD1Y1-gYw5Qc58MAIf6GarwO5VD6b8JXFicruhdf0eMQh3xohuUzDcE-SGvHkO6yqmd1iiRVCYkfccFSj9Vd6kOAvJZbZeD6I9AscQ"/>
+</div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Vibe Bar</span>
+</div>
+<!-- Repeated for more establishments -->
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-20 h-20 rounded-full p-[3px] bg-gradient-to-tr from-primary to-secondary-container">
+<div class="w-full h-full rounded-full border-4 border-background overflow-hidden">
+<img alt="story-2" class="w-full h-full object-cover" data-alt="Interior of a luxury Japanese restaurant with warm wood textures and minimalist neon accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCglQxm94AkxJnlrL8k0nyCA9cVvVu_d6jam4dWwP7aZeIYFq6cpGG0GAfr3kRhYxugi6-dWYxXjBWqkVtYVQS23Rgy73SQ137VACaEtqbyMtsw1ocmdR4Dw_fw-5zcg8yySa2Q17A-xbHPDAXrfNFksDyNUZwQ4AdKgfiKF2EoUaGuOwbL6cgKW1IiF5dNUVP9zkU82cTAliIW6opYRUChFekwarShi7IEt06t9uPbGijh_rO4mwVUSPCMdMzUoq3BuKhkWiAEyQ"/>
+</div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Sakura</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2">
+<div class="w-20 h-20 rounded-full p-[3px] bg-gradient-to-tr from-primary to-secondary-container">
+<div class="w-full h-full rounded-full border-4 border-background overflow-hidden">
+<img alt="story-3" class="w-full h-full object-cover" data-alt="Modern fine dining table setup with candlelight and dark elegant atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBGZmqV9fo9jrUZxnbsRpgC97vykOd-GNnIn4OjhXWEGj3PdAyo7urkINNzdZH1dQsBgwGBm7QZp-Jy4yQLAoqyR7VRh7chZMZwOWO6_9HU6fCS9g4zEzsigW6fjKy8vwL7uxf9kfdDcMPQzyrXTZwu4KrO8RF0qrly98rjPit3QO8-cB9pkC6etIyuXLnqPwyy7GSCNu9TCETJeTZvxmOpCHe3D-akIOs6JJhPv7R3lGOZN68SoiWqwDH_8pPzYO6F-EFOHbeZHw"/>
+</div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Lumière</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-20 h-20 rounded-full p-[3px] bg-surface-container-highest">
+<div class="w-full h-full rounded-full border-4 border-background overflow-hidden">
+<img alt="story-4" class="w-full h-full object-cover" data-alt="Chef preparing a gourmet dish in a high-end kitchen with moody cinematic lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnKnqW0mP335KjnbVkbhvC9sN5k63qsXuZGwmjTGsWVrWuOW0c2puQj4NPg7DQG50xs0pVUUQdgoS5l7LBWXHoKECaoxA1x8ullLNp9Vf3Hyw3p0vLIUUDrFzzvACs63vyAI7KKPO1jp2GmZCcUjs8GBQB9A-_EUZuRlgVqW0n0rADev6Q_BrIf3CX4yUc4yiu5871gCt1lWVsh2jVFfY2rvBJMVOZ8xq4JHKol8g0cH_C8z2bTg5-OD92pRCrNosoZE8MOc0HPg"/>
+</div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Grill House</span>
+</div>
+<div class="flex-shrink-0 flex flex-col items-center gap-2 opacity-60">
+<div class="w-20 h-20 rounded-full p-[3px] bg-surface-container-highest">
+<div class="w-full h-full rounded-full border-4 border-background overflow-hidden">
+<img alt="story-5" class="w-full h-full object-cover" data-alt="Artisanal pizza coming out of a wood-fired oven with orange glowing embers" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5RuSRE2KXH_e6vbPoTFxLhhR1AP_rqaiHFFArbDKaV7ePPuHHDh0Nt3JTTWZzcAO06v0z1Kv_Bt26RkJ_4rbBYPGALLrxGoJZPaqtjvh1Uz6EAR73sw_lLWZFvjgQOydwkULhaS5oYh4v4jP7dvz7vKERmAMGUDodvPTkDIlG9VRlpvwLlPH4ULXxTPXH8G6gcdmTTzczqIlSCXmzrOUsUK-bJKUxkuJDM2WTkKHjBenpApxdrpEIzMegO0IY8ChegmFVsThzPQ"/>
+</div>
+</div>
+<span class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">Napoli</span>
+</div>
+</div>
+</section>
+<!-- Search Bar -->
+<section class="relative">
+<div class="relative group">
+<span class="material-symbols-outlined absolute left-5 top-1/2 -translate-y-1/2 text-primary">search</span>
+<input class="w-full bg-surface-container-highest border-none rounded-xl py-5 pl-14 pr-6 text-on-surface placeholder:text-on-surface-variant focus:ring-2 focus:ring-primary/50 transition-all font-body" placeholder="Find your vibe..." type="text"/>
+</div>
+</section>
+<!-- Vibe Selector -->
+<section>
+<div class="flex gap-3 overflow-x-auto no-scrollbar pb-2">
+<button class="flex items-center gap-2 whitespace-nowrap bg-primary-container text-on-primary-container px-6 py-3 rounded-full font-bold text-sm tracking-wide transition-all shadow-lg shadow-primary/20">
+                    🕯️ Romântico
+                </button>
+<button class="flex items-center gap-2 whitespace-nowrap bg-surface-container-highest text-on-surface-variant px-6 py-3 rounded-full font-bold text-sm tracking-wide hover:text-on-surface hover:bg-surface-container-high transition-all">
+                    🎸 Música ao vivo
+                </button>
+<button class="flex items-center gap-2 whitespace-nowrap bg-surface-container-highest text-on-surface-variant px-6 py-3 rounded-full font-bold text-sm tracking-wide hover:text-on-surface transition-all">
+                    👔 Negócios
+                </button>
+<button class="flex items-center gap-2 whitespace-nowrap bg-surface-container-highest text-on-surface-variant px-6 py-3 rounded-full font-bold text-sm tracking-wide hover:text-on-surface transition-all">
+                    👨‍👩‍👧‍👦 Família
+                </button>
+<button class="flex items-center gap-2 whitespace-nowrap bg-surface-container-highest text-on-surface-variant px-6 py-3 rounded-full font-bold text-sm tracking-wide hover:text-on-surface transition-all">
+                    🍕 Quick Bite
+                </button>
+<button class="flex items-center gap-2 whitespace-nowrap bg-surface-container-highest text-on-surface-variant px-6 py-3 rounded-full font-bold text-sm tracking-wide hover:text-on-surface transition-all">
+                    🥂 Rooftop
+                </button>
+</div>
+</section>
+<!-- Featured Section - Bento Grid -->
+<section class="space-y-6">
+<div class="flex justify-between items-end">
+<div>
+<span class="text-primary font-bold text-[10px] uppercase tracking-[0.2em]">Curated Hotspots</span>
+<h2 class="font-headline text-3xl font-bold text-on-surface">Trending in Luanda</h2>
+</div>
+<button class="text-primary text-sm font-bold flex items-center gap-1 group">
+                    View all <span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<!-- Large Card -->
+<div class="group relative overflow-hidden rounded-xl aspect-[4/5] md:aspect-auto md:h-[500px] bg-surface-container-low border border-white/5">
+<img alt="Restaurant 1" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Dramatic interior of a high-end restaurant with a large glowing tree installation and emerald green velvet seating" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCCs192nJljst5z1Omb9iHu1MZi1nUeOp-A-WBwY3kxoHme6GBmRm4yzGc5Puc5nkqJBWWL_e2-DN1rgN0h-FXihz_4ID7dPNFr10L8lMjJ8Cu3SHq25jcCOpuu2W401X3QMEqutw4k4uWFHamLabwFMaOHylEcnHtUMXtiqw9VT-Zoulv3CTL2X3LLxlLBhFBUhmIIh7WNptZDL4H0-zLo1h6jO6d6Jw5eNyeTTuV3Wt-c4zZ7EnFmTx6weu9RosRKNR0JslZvjg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+<div class="absolute top-6 left-6 flex gap-2">
+<span class="bg-primary/90 text-on-primary-fixed px-3 py-1 rounded-full text-xs font-black backdrop-blur-md">4.9</span>
+<span class="bg-black/40 text-white px-3 py-1 rounded-full text-xs font-bold backdrop-blur-md border border-white/10 uppercase tracking-widest">Premium</span>
+</div>
+<div class="absolute bottom-8 left-8 right-8">
+<span class="text-primary-dim font-bold text-[10px] uppercase tracking-widest">Rooftop Lounge</span>
+<h3 class="font-headline text-4xl font-bold text-white mt-1">Skyline Luanda</h3>
+<p class="text-on-surface-variant text-sm mt-2 line-clamp-2">The most exclusive views of the bay combined with contemporary fusion cuisine.</p>
+<button class="mt-6 w-full py-4 bg-white text-black font-black rounded-full uppercase tracking-widest text-xs active:scale-95 transition-all">Book table</button>
+</div>
+</div>
+<!-- Vertical Bento Stack -->
+<div class="grid grid-rows-2 gap-6">
+<!-- Top Small Card -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low border border-white/5">
+<img alt="Restaurant 2" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Vibrant Italian pizzeria with neon signs, checkered floors and a lively social atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAy7fkH14LYUYtS7yikleiQhI72hzk51Xm-gwsZcIKTdDpAVo77P0MIOoys0PvNUKnICQgR8OIqbhNsGxz2IkhkDxnruRL5NDYNFcovIUkEUpbLjPdDMAe27YfIrhXQ_hSW_NqcGqX_T6KbK9uFHPcKgyQRufXgLOFdCs3NDsYF0kvX7LvcRb1sD5t9tKsUIGMgr1Yp3GRlAqCjKEzrUES6wus8g4PAIpf6i0cOtsI-K8jk_AnFzMKsMyYWnEqWQqPlkLX1D0hRZQ"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div>
+<span class="text-secondary-dim font-bold text-[10px] uppercase tracking-widest">Quick Bite</span>
+<h3 class="font-headline text-2xl font-bold text-white mt-1">Napoletana Hub</h3>
+</div>
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined leading-none">star</span>
+<span class="font-bold text-sm">4.7</span>
+</div>
+</div>
+</div>
+<!-- Bottom Small Card -->
+<div class="group relative overflow-hidden rounded-xl bg-surface-container-low border border-white/5">
+<img alt="Restaurant 3" class="absolute inset-0 w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Moody dark restaurant interior with industrial steel elements and glowing warm filament bulbs" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOnFBr-oF01X3_TW0LsTX4W0g_oDG_tZJUdQLrXqpSYnqMI5TWnkZ5IMTnAdV3ylFJ7qbnNNf6OUFumpjx8KqP0jZgucWryM6zJVEpMMp5UTnvo2W5fdyWbHzSqalLQ83RMO7bvbTXzDuJUcV0lA5L7_IVLu29cG3vcjbkx5GZHQ6yG78_WOm5aHFcHZvQHu-vrvZvBHQq6rl37ysxiABONDJbHf7cMvQFITfizCCCd8YsWYgVbEZdCUZS2KB0X_38dBwFYGnCvw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 to-transparent"></div>
+<div class="absolute bottom-6 left-6 right-6 flex justify-between items-end">
+<div>
+<span class="text-tertiary font-bold text-[10px] uppercase tracking-widest">Business</span>
+<h3 class="font-headline text-2xl font-bold text-white mt-1">Iron &amp; Oak</h3>
+</div>
+<div class="bg-white/10 backdrop-blur-md border border-white/20 p-2 rounded-lg text-primary">
+<span class="material-symbols-outlined leading-none">star</span>
+<span class="font-bold text-sm">4.8</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- New Categories (Optional Discovery) -->
+<section class="pb-10">
+<h2 class="font-headline text-2xl font-bold text-on-surface mb-6">Explore Genres</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square rounded-xl bg-surface-container-highest flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary-dim group-hover:scale-110 transition-transform">restaurant</span>
+<span class="font-bold text-xs uppercase tracking-widest text-on-surface-variant">Fine Dining</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-highest flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+<span class="material-symbols-outlined text-4xl text-secondary-dim group-hover:scale-110 transition-transform">local_bar</span>
+<span class="font-bold text-xs uppercase tracking-widest text-on-surface-variant">Cocktail Bars</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-highest flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+<span class="material-symbols-outlined text-4xl text-tertiary group-hover:scale-110 transition-transform">bakery_dining</span>
+<span class="font-bold text-xs uppercase tracking-widest text-on-surface-variant">Dessert spots</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-highest flex flex-col items-center justify-center gap-3 border border-white/5 hover:border-primary/30 transition-all group">
+<span class="material-symbols-outlined text-4xl text-primary group-hover:scale-110 transition-transform">set_meal</span>
+<span class="font-bold text-xs uppercase tracking-widest text-on-surface-variant">Sea Food</span>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<footer class="fixed bottom-0 w-full px-6 pb-8 flex justify-around items-center z-50">
+<div class="bg-[#131313]/90 backdrop-blur-2xl w-full max-w-md mx-auto rounded-full border border-white/10 flex justify-between items-center p-2 shadow-[0_-10px_40px_rgba(0,0,0,0.5)]">
+<!-- Discover Active -->
+<button class="flex flex-col items-center justify-center text-[#00FF41] bg-[#00FF41]/10 rounded-full py-2 px-6 active:scale-90 duration-300 ease-out transition-colors">
+<span class="material-symbols-outlined" data-weight="fill">explore</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Discover</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/40 py-2 px-6 hover:text-white active:scale-90 duration-300 ease-out transition-colors">
+<span class="material-symbols-outlined">map</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Map</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/40 py-2 px-6 hover:text-white active:scale-90 duration-300 ease-out transition-colors">
+<span class="material-symbols-outlined">confirmation_number</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Orders</span>
+</button>
+<button class="flex flex-col items-center justify-center text-white/40 py-2 px-6 hover:text-white active:scale-90 duration-300 ease-out transition-colors">
+<span class="material-symbols-outlined">person</span>
+<span class="font-['Manrope'] text-[10px] font-bold uppercase tracking-widest mt-1">Profile</span>
+</button>
+</div>
+</footer>
+</body></html>

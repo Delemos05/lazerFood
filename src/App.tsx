@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import React from 'react';
+import React, { useState } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { STORIES, VIBES, TRENDING_VENUES, CATEGORIES } from './constants';
 import { useAppState } from './hooks/useAppState';
@@ -24,6 +24,7 @@ import ChatInterface from './components/ChatInterface';
 import InteractiveMap from './components/InteractiveMap';
 import VenueDetails from './components/VenueDetails';
 import LoginScreen from './components/LoginScreen';
+import AllVenuesPage from './components/AllVenuesPage';
 import { Star, ChevronLeft, Share2, Heart, Clock, MapPin, Phone } from 'lucide-react';
 import { Venue } from './types';
 
@@ -49,9 +50,24 @@ function AppContent() {
     closeVenueDetails,
   } = useAppState();
   const { theme } = useTheme();
+  
+  // Estados para filtragem e pesquisa
+  const [searchTerm, setSearchTerm] = useState('');
+  const [selectedCategory, setSelectedCategory] = useState('');
+  const [selectedVibe, setSelectedVibe] = useState('');
+  const [sortBy, setSortBy] = useState('rating');
+  const [showAllVenues, setShowAllVenues] = useState(false);
 
   const handleProfileClick = () => {
     handleTabChange('profile');
+  };
+
+  const handleSeeAllClick = () => {
+    setShowAllVenues(true);
+  };
+
+  const handleBackFromAllVenues = () => {
+    setShowAllVenues(false);
   };
 
   if (!isAuthenticated) {
@@ -69,6 +85,15 @@ function AppContent() {
       case 'profile':
         return <ProfileView />;
       default:
+        if (showAllVenues) {
+          return (
+            <AllVenuesPage
+              venues={TRENDING_VENUES}
+              onVenueClick={handleVenueSelect}
+              onBack={handleBackFromAllVenues}
+            />
+          );
+        }
         return (
           <motion.div
             initial={{ opacity: 0, y: 20 }}
@@ -78,6 +103,14 @@ function AppContent() {
             <TrendingVenues 
               venues={TRENDING_VENUES} 
               onVenueClick={handleVenueSelect}
+              searchTerm={searchTerm}
+              selectedCategory={selectedCategory}
+              selectedVibe={selectedVibe}
+              sortBy={sortBy}
+              onCategoryChange={setSelectedCategory}
+              onVibeChange={setSelectedVibe}
+              onSortChange={setSortBy}
+              onSeeAllClick={handleSeeAllClick}
             />
           </motion.div>
         );
@@ -92,7 +125,11 @@ function AppContent() {
         color: theme === 'light' ? '#0f172a' : '#f8fafc'
       }}
     >
-      <Header onProfileClick={handleProfileClick} />
+      <Header 
+        onProfileClick={handleProfileClick}
+        onSearchChange={setSearchTerm}
+        searchTerm={searchTerm}
+      />
 
       {/* Stories Section */}
       {activeTab === 'discover' && (

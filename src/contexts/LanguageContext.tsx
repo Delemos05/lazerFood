@@ -134,7 +134,24 @@ const translations: Translations = {
 
   // Common
   'away': { pt: 'de distância', en: 'away' },
-  'currentLang': { pt: 'Português', en: 'English' }
+  'currentLang': { pt: 'Português', en: 'English' },
+
+  // Filters
+  'filters': { pt: 'Filtros', en: 'Filters' },
+  'clearFilters': { pt: 'Limpar Filtros', en: 'Clear Filters' },
+  'categories': { pt: 'Categorias', en: 'Categories' },
+  'vibes': { pt: 'Ambientes', en: 'Vibes' },
+  'sortBy': { pt: 'Ordenar por', en: 'Sort by' },
+  'results': { pt: 'resultados', en: 'results' },
+  'noResults': { pt: 'Nenhum resultado encontrado', en: 'No results found' },
+  'tryDifferentFilters': { pt: 'Tente filtros diferentes ou uma nova busca', en: 'Try different filters or a new search' },
+
+  // All Venues Page
+  'allVenues': { pt: 'Todos os Restaurantes', en: 'All Venues' },
+  'venuesAvailable': { pt: 'restaurantes disponíveis', en: 'venues available' },
+  'filteredFrom': { pt: 'filtrados de', en: 'filtered from' },
+  'totalVenues': { pt: 'restaurantes totais', en: 'total venues' },
+  'averageRating': { pt: 'avaliação média', en: 'average rating' }
 };
 
 interface LanguageContextType {

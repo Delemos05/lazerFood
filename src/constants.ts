@@ -43,6 +43,42 @@ export const TRENDING_VENUES: Venue[] = [
     rating: 4.8,
     image: 'https://images.unsplash.com/photo-1550966842-2849a2202764?auto=format&fit=crop&w=600&q=80',
     vibe: 'Negócios'
+  },
+  {
+    id: '4',
+    name: 'Sakura Sushi',
+    category: 'Alta Gastronomia',
+    rating: 4.6,
+    image: 'https://images.unsplash.com/photo-1579584425555-c3ce17fd4353?auto=format&fit=crop&w=600&q=80',
+    description: 'Autêntica culinária japonesa com ingredientes frescos importados.',
+    vibe: 'Romântico'
+  },
+  {
+    id: '5',
+    name: 'Jazz & Bourbon',
+    category: 'Cocktail Bars',
+    rating: 4.8,
+    image: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80',
+    description: 'Música ao vivo toda noite com os melhores clássicos do jazz.',
+    vibe: 'Música ao Vivo'
+  },
+  {
+    id: '6',
+    name: 'Dolce Vita',
+    category: 'Sobremesas',
+    rating: 4.5,
+    image: 'https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=600&q=80',
+    description: 'Sobremesas artesanais italianas e cafés especiais.',
+    vibe: 'Família'
+  },
+  {
+    id: '7',
+    name: 'Seafood Palace',
+    category: 'Frutos do Mar',
+    rating: 4.7,
+    image: 'https://images.unsplash.com/photo-1549692520-acc6669e2f95?auto=format&fit=crop&w=600&q=80',
+    description: 'O mais fresco pescado e frutos do mar da costa.',
+    vibe: 'Família'
   }
 ];
 

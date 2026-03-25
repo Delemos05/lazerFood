@@ -7,9 +7,11 @@ import ThemeToggle from './ThemeToggle';
 
 interface HeaderProps {
   onProfileClick: () => void;
+  onSearchChange: (searchTerm: string) => void;
+  searchTerm: string;
 }
 
-export default function Header({ onProfileClick }: HeaderProps) {
+export default function Header({ onProfileClick, onSearchChange, searchTerm }: HeaderProps) {
   const { user } = useAuth();
   const { t } = useLanguage();
   const { theme } = useTheme();
@@ -43,6 +45,8 @@ export default function Header({ onProfileClick }: HeaderProps) {
             <input
               type="text"
               placeholder={t('searchVenues')}
+              value={searchTerm}
+              onChange={(e) => onSearchChange(e.target.value)}
               className="w-full rounded-full py-2.5 pl-10 pr-4 text-sm transition-all duration-300 focus:outline-none focus:ring-0"
               style={{
                 backgroundColor: theme === 'light' ? '#f1f5f9' : '#1a1a1a',

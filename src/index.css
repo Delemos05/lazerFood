@@ -28,6 +28,48 @@
   .surface-high-force-light {
     background-color: #ffffff !important;
   }
+
+  /* Cores primárias personalizadas */
+  .text-primary-neon {
+    color: #00FF41 !important;
+  }
+  
+  .bg-primary-neon {
+    background-color: #00FF41 !important;
+  }
+  
+  .border-primary-neon {
+    border-color: #00FF41 !important;
+  }
+  
+  /* Ajustar cor neon para light mode */
+  .light .text-primary-neon {
+    color: #00CC33 !important;
+  }
+  
+  .light .bg-primary-neon {
+    background-color: #00CC33 !important;
+  }
+  
+  .light .border-primary-neon {
+    border-color: #00CC33 !important;
+  }
+  
+  .text-primary {
+    color: var(--color-on-surface) !important;
+  }
+  
+  .bg-surface-low {
+    background-color: var(--color-surface-low) !important;
+  }
+  
+  .bg-surface-high {
+    background-color: var(--color-surface-high) !important;
+  }
+  
+  .bg-surface-highest {
+    background-color: var(--color-surface-highest) !important;
+  }
 }
 
 @layer base {
@@ -75,30 +117,6 @@
   }
   
   /* FORÇAR SUPERFÍCIES */
-  .bg-surface-low {
-    background-color: #131313 !important;
-  }
-  
-  .light .bg-surface-low {
-    background-color: #f8f9fa !important;
-  }
-  
-  .bg-surface-high {
-    background-color: #1a1919 !important;
-  }
-  
-  .light .bg-surface-high {
-    background-color: #ffffff !important;
-  }
-  
-  .bg-surface-highest {
-    background-color: #262626 !important;
-  }
-  
-  .light .bg-surface-highest {
-    background-color: #ffffff !important;
-  }
-  
   .glass-effect {
     background: rgba(255, 255, 255, 0.05);
     backdrop-filter: blur(10px);
@@ -118,6 +136,51 @@
   
   .light .text-gray-400, .light .text-gray-500, .light .text-gray-600 {
     color: #6c757d !important;
+  }
+  
+  /* Corrigir textos brancos no light mode */
+  .text-white {
+    color: #ffffff !important;
+  }
+  
+  .light .text-white {
+    color: #1f2937 !important;
+  }
+  
+  /* Corrigir textos gray-300 no light mode */
+  .text-gray-300 {
+    color: #d1d5db !important;
+  }
+  
+  .light .text-gray-300 {
+    color: #4b5563 !important;
+  }
+  
+  /* Corrigir outras cores de texto para light mode */
+  .text-primary {
+    color: var(--color-on-surface) !important;
+  }
+  
+  .light .text-primary {
+    color: #1f2937 !important;
+  }
+  
+  /* Corrigir bordas brancas no light mode */
+  .border-white {
+    border-color: #ffffff !important;
+  }
+  
+  .light .border-white {
+    border-color: #e5e7eb !important;
+  }
+  
+  /* Corrigir textos com opacidade */
+  .text-white\/80, .text-white\/90 {
+    color: rgba(255, 255, 255, 0.8) !important;
+  }
+  
+  .light .text-white\/80, .light .text-white\/90 {
+    color: rgba(31, 41, 55, 0.8) !important;
   }
 }
 
